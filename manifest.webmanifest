@@ -1,0 +1,19 @@
+{
+  "name": "इस्लामिक वाक़ियात",
+  "short_name": "वाक़ियात",
+  "lang": "hi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f8f3",
+  "theme_color": "#073b2c",
+  "description": "Quran ki roshni mein Islami waqiyat aur sabaq.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
