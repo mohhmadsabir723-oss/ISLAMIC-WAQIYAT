@@ -1,0 +1,10 @@
+{
+  "appId": "com.sabir.islamicwaqiyat",
+  "appName": "Islamic Waqiyat",
+  "webDir": "www",
+  "server": {
+    "url": "https://mohhmadsabir723-oss.github.io/ISLAMIC-WAQIYAT/",
+    "cleartext": false,
+    "androidScheme": "https"
+  }
+}
