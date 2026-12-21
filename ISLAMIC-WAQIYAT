@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102d24">
+<title>Islamic Waqiyat | इस्लामिक वाक़ियात</title>
+<meta name="description" content="कुरान और सहीह हदीस की रोशनी में इस्लामिक वाक़ियात और नसीहतें।">
+<link rel="manifest" href="manifest.json">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f5f1e6;
+ color:#18382c;
+}
+header{
+ background:linear-gradient(135deg,#071c15,#20543c);
+ color:white;
+ text-align:center;
+ padding:35px 15px;
+ border-bottom:4px solid #d8b65d;
+}
+header h1{color:#f5d98b;font-size:30px}
+header p{line-height:1.7}
+.arabic{font-size:35px;color:#f5d98b}
+.container{max-width:900px;margin:auto;padding:15px}
+.intro{
+ background:white;padding:20px;
+ border-radius:15px;text-align:center;
+ margin-top:-15px;box-shadow:0 4px 15px #0001;
+}
+h2{color:#174532}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.card{
+ background:white;
+ padding:18px 10px;
+ border-radius:13px;
+ text-align:center;
+ text-decoration:none;
+ color:#174532;
+ font-weight:bold;
+ border:1px solid #e4d7b6;
+}
+.card span{display:block;font-size:27px;margin-bottom:9px}
+.story{
+ background:white;
+ padding:20px;
+ border-radius:14px;
+ border-left:5px solid #c7a34e;
+ line-height:1.8;
+ margin-bottom:15px;
+}
+.source{font-size:13px;color:#75643c}
+button{
+ background:#174532;color:white;
+ border:0;padding:12px 20px;
+ border-radius:8px;cursor:pointer;
+}
+footer{
+ background:#102d24;color:white;
+ text-align:center;padding:25px;
+}
+@media(max-width:400px){
+ header h1{font-size:25px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="arabic">☪</div>
+<h1>इस्लामिक वाक़ियात</h1>
+<p>اسلامی واقعات</p>
+<p>कुरान • हदीस • अंबिया • सहाबा • इस्लामिक इतिहास</p>
+</header>
+
+<div class="container">
+
+<div class="intro">
+<h2>बिस्मिल्लाहिर्रहमानिर्रहीम</h2>
+<p>इल्म हासिल करें, ईमान मजबूत करें और अच्छी बातों को दूसरों तक पहुंचाएं।</p>
+</div>
+
+<h2>📚 हमारी इस्लामिक लाइब्रेरी</h2>
+
+<div class="grid">
+<a class="card" href="#quran"><span>📖</span>कुरान के वाक़ियात</a>
+<a class="card" href="#ambiya"><span>🕌</span>नबियों के किस्से</a>
+<a class="card" href="#sahaba"><span>🌙</span>सहाबा की जिंदगी</a>
+<a class="card" href="#history"><span>📜</span>इस्लामिक इतिहास</a>
+<a class="card" href="#sabr"><span>🤲</span>सब्र और शुक्र</a>
+<a class="card" href="#quiz"><span>❓</span>इस्लामिक सवाल-जवाब</a>
+</div>
+
+<h2>🌙 आज का वाक़िया</h2>
+
+<div class="story" id="quran">
+<h3>मूसा (अलैहिस्सलाम) और फिरऔन</h3>
+<p>
+अल्लाह तआला ने हज़रत मूसा और हज़रत हारून
+(अलैहिमस्सलाम) को फिरऔन के पास भेजते हुए
+उसे नरमी से बात कहने का हुक्म दिया।
+</p>
+<p>
+इससे हमें सीख मिलती है कि किसी से बात करते
+समय नरमी और समझदारी अपनानी चाहिए।
+</p>
+<div class="source">
+संदर्भ: सूरह ताहा 20:43-44
+</div>
+</div>
+
+<h2 id="ambiya">🕌 अंबिया के वाक़ियात</h2>
+<div class="story">
+<p>आदम, नूह, इब्राहीम, यूसुफ, मूसा और ईसा
+(अलैहिमुस्सलाम) की जिंदगी से प्रमाणित घटनाएं।</p>
+</div>
+
+<h2 id="sahaba">🌙 सहाबा के वाक़ियात</h2>
+<div class="story">
+<p>अबू बकर, उमर, उस्मान, अली
+(रज़ियल्लाहु अन्हुम) और अन्य सहाबा की जिंदगी।</p>
+</div>
+
+<h2 id="history">📜 इस्लामिक इतिहास</h2>
+<div class="story">
+<p>इस्लाम के महत्वपूर्ण ऐतिहासिक घटनाक्रम।</p>
+</div>
+
+<h2 id="sabr">🤲 सब्र और शुक्र</h2>
+<div class="story">
+<p>कुरान और प्रमाणित हदीस की रोशनी में
+सब्र, शुक्र, रहम और अच्छे अख़लाक़ की शिक्षा।</p>
+</div>
+
+<h2 id="quiz">❓ आज का सवाल</h2>
+<div class="story">
+<p>सवाल: मूसा (अ.स.) को फिरऔन से किस अंदाज़ में बात करने का हुक्म दिया गया?</p>
+<details>
+<summary>जवाब देखें</summary>
+<p>नरमी से बात करने का।</p>
+<p class="source">सूरह ताहा 20:44</p>
+</details>
+</div>
+
+<div class="story">
+<strong>एक जरूरी बात:</strong>
+<p>हर धार्मिक वाक़िये के साथ कुरान या प्रमाणित हदीस का हवाला दिया जाएगा। कमजोर और मनगढ़ंत किस्सों को सहीह बताकर पेश नहीं किया जाएगा।</p>
+</div>
+
+</div>
+
+<footer>
+<h3>इस्लामिक वाक़ियात</h3>
+<p>इल्म सीखें • अमल करें • दूसरों तक पहुंचाएं</p>
+</footer>
+
+</body>
+</html>
