@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohhmadsabir723-oss.github.io/ISLAMIC-WAQIYAT/sitemap.xml
